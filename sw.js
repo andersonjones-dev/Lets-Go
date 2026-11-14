@@ -8,7 +8,7 @@
  *
  * The app always opens from the saved copy, so it works with no internet.
  */
-const VERSION = 'letsgo-v13';
+const VERSION = 'letsgo-v14';
 const PREFIX = 'letsgo-';   // only caches starting with this are ever deleted: other apps share this storage
 const LIB = 'letsgo-lib';         // fonts and libraries from other sites, kept between versions
 const KEEP = [];
@@ -17,6 +17,7 @@ const CORE = [
   'index.html',
   'config.js',
   'update.js',
+  'install.js',
   'about.js',
   'manifest.webmanifest',
   'icons/apple-touch-icon.png',
