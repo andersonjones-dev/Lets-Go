@@ -11,7 +11,7 @@ A mobile-first group-trip planner for friends: plan days and drives together, vo
 | `supabase/setup.sql` | One-time database setup that keeps each trip private to its members |
 | `manifest.webmanifest` | Lets the app be added to the Home Screen with its name and icon |
 | `sw.js` | Offline support, so the app opens without internet |
-| `update.js` | Shows "A new version of Let’s Go is ready" with an Update button after you publish a change |
+| `/App-Kit/v1/kit.js` | Shared install strip, About panel and update bar (lives in the App-Kit repo, shared by all apps) |
 | `icons/` | App icons for the Home Screen and browser tab |
 
 ## 1. Turn on the website (GitHub Pages)

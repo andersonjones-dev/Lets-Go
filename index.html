@@ -3197,8 +3197,8 @@ if ("serviceWorker" in navigator && location.protocol === "https:") {
   window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 }
 </script>
-<script src="about.js" data-app="Let’s Go" data-desc="Plan group trips together: the day-by-day plan, shared tasks and expenses, and quick UPI settle-up with friends." data-fine="UPI payments open your own UPI app with the amount filled in. Let’s Go never holds or moves money."></script>
-<script src="install.js" data-app="Let’s Go"></script>
-<script src="update.js" data-app="Let’s Go"></script>
+<script src="/App-Kit/v1/kit.js" data-part="about" data-app="Let’s Go" data-desc="Plan group trips together: the day-by-day plan, shared tasks and expenses, and quick UPI settle-up with friends." data-fine="UPI payments open your own UPI app with the amount filled in. Let’s Go never holds or moves money."></script>
+<script src="/App-Kit/v1/kit.js" data-part="install" data-app="Let’s Go"></script>
+<script src="/App-Kit/v1/kit.js" data-part="update" data-app="Let’s Go"></script>
 </body>
 </html>
